@@ -6,7 +6,7 @@
     "notes": "CLI: make-look-scanned in.pdf -> in.scanned.pdf",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/overflowy/make-look-scanned/releases/download/1.1.0/make-look-scanned_windows_amd64.tar.gz",
+            "url": "https://github.com/overflowy/make-look-scanned/releases/download/v1.1.0/make-look-scanned_windows_amd64.tar.gz",
             "hash": "484c12d0ca55b023a9834126c76fe51e86da34829990dace53168c7833609b3a",
             "extract_dir": "make-look-scanned_windows_amd64",
             "bin": "make-look-scanned.exe"
@@ -18,7 +18,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/overflowy/make-look-scanned/releases/download/$version/make-look-scanned_windows_amd64.tar.gz",
+                "url": "https://github.com/overflowy/make-look-scanned/releases/download/v$version/make-look-scanned_windows_amd64.tar.gz",
                 "extract_dir": "make-look-scanned_windows_amd64"
             }
         }

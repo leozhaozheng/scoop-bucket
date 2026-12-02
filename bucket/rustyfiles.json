@@ -1,12 +1,12 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "eb12c57b5dc19da13e8d52a1e06d8d1dfff8338f64ef77388cdebfea23582b63",
-            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.0.6/rustyfiles-win-Portable.zip"
+            "hash": "90d221abcea5587a969eb20f485333b0f466399bd3c54e99dc6021a19114beae",
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.0.7/rustyfiles-win-Portable.zip"
         },
         "arm64": {
-            "hash": "3d66157cf4380ba0148fe21e4a61aabfe309036d93a9a398a250c8b0c48cf8c0",
-            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.0.6/rustyfiles-win-arm64-Portable.zip"
+            "hash": "63f0ac214c018fe6f3be95f75327dcbc0cdf9440dd6367865f1a0b0abcef7593",
+            "url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.0.7/rustyfiles-win-arm64-Portable.zip"
         }
     },
     "autoupdate": {
@@ -37,5 +37,5 @@
     "uninstaller": {
         "script": "Stop-Process -Name rustyfiles -Force -ErrorAction SilentlyContinue"
     },
-    "version": "1.0.6"
+    "version": "1.0.7"
 }

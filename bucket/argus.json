@@ -1,0 +1,53 @@
+{
+    "architecture": {
+        "64bit": {
+            "hash": "aab5684c060dbc1b5c0b484f1f2ffd3f479a34a2e5abd0d725035f9f32ccd4a6",
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.7.0/Argus_0.7.0_x64.exe"
+        },
+        "arm64": {
+            "hash": "fd377a7ad06ce7d5dc8ac96c55410b735d25adee5b8f1dcc3ed652e583a4f2c2",
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.7.0/Argus_0.7.0_arm64.exe"
+        }
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_arm64.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    },
+    "bin": "Argus.exe",
+    "checkver": {
+        "github": "https://github.com/Ray-lea/Argus"
+    },
+    "description": "Fast, modern and informative Windows task manager.",
+    "homepage": "https://argustask.com/",
+    "installer": {
+        "script": [
+            "Move-Item \"$dir\\Argus_*.exe\" \"$dir\\Argus.exe\" -Force"
+        ]
+    },
+    "license": "AGPL-3.0-or-later",
+    "notes": "Portable build (no in-app auto-update); shares settings and history with the installed edition.",
+    "pre_install": [
+        "Stop-Process -Name Argus -Force -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "Argus.exe",
+            "Argus"
+        ]
+    ],
+    "uninstaller": {
+        "script": [
+            "Stop-Process -Name Argus -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "version": "0.7.0"
+}

@@ -1,0 +1,48 @@
+{
+    "architecture": {
+        "64bit": {
+            "hash": "fe0665b6ae372b24293dc0bbb731574f859956c9b45e611e375f30021eb1dfda",
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-585/OpenCode-Rune-0.0.0-dev-585-windows-x64.zip"
+        },
+        "arm64": {
+            "hash": "f09a60f5f182da2680daa1888b5e16cf51b240f4893cfc5c7ed3721c2eae9f31",
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-585/OpenCode-Rune-0.0.0-dev-585-windows-arm64.zip"
+        }
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anomalyco/opencode-rune/releases/download/v$version/OpenCode-Rune-$version-windows-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/anomalyco/opencode-rune/releases/download/v$version/OpenCode-Rune-$version-windows-arm64.zip"
+            }
+        }
+    },
+    "checkver": {
+        "regex": "/releases/tag/v([\\d.]+-dev-\\d+)\"",
+        "url": "https://github.com/anomalyco/opencode-rune/releases"
+    },
+    "description": "OpenCode Desktop rewritten from scratch in Rust on Rune (no Electron/Chromium)",
+    "homepage": "https://github.com/anomalyco/opencode-rune",
+    "license": "MIT",
+    "notes": [
+        "Dev channel build (0.0.0-dev-NNN): upstream publishes new dev builds very frequently, so the bucket version moves fast.",
+        "The app also auto-updates itself in the background; if it updates ahead of the bucket, a later scoop update reinstalls the bucket version."
+    ],
+    "pre_install": [
+        "Stop-Process -Name opencode-desktop, opencode-cli -Force -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "opencode-desktop.exe",
+            "OpenCode (Rune)"
+        ]
+    ],
+    "uninstaller": {
+        "script": [
+            "Stop-Process -Name opencode-desktop, opencode-cli -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "version": "0.0.0-dev-585"
+}

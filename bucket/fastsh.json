@@ -1,8 +1,8 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "895a10763ae2c32b0e36aaf9a476a0842c38165e005158137a44ec35ace7c2f3",
-            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.4.3/fastsh-windows-x86_64.exe#/fastsh.exe"
+            "hash": "046610d0efe44779a141b7a0841a88f02cd82d963743ce61c731a7d918d3d89d",
+            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.5.0/fastsh-windows-x86_64.exe#/fastsh.exe"
         }
     },
     "autoupdate": {
@@ -34,5 +34,5 @@
     "uninstaller": {
         "script": "Stop-Process -Name fastsh -Force -ErrorAction SilentlyContinue"
     },
-    "version": "1.4.3"
+    "version": "1.5.0"
 }

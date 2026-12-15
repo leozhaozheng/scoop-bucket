@@ -1,8 +1,8 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "cc49fbdd8e8d2cd98aeba5e749f2f9828517ecd06d201ca5ce1d4e2efd9ecc8e",
-            "url": "https://download.pixpin.cn/PixPin_win_3.6.6.0.zip"
+            "hash": "8b7dc241811cc79013dc0802571fc016b8a151c81a90c7990a3cf2696344a67a",
+            "url": "https://download.pixpin.cn/PixPin_win_3.7.4.8.zip"
         }
     },
     "autoupdate": {
@@ -26,12 +26,8 @@
         "Config",
         "OcrModel"
     ],
-    "post_install": [
-        "if (!(Test-Path \"$dir\\Config\\config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\Config\\config.json\" -Value '{\"System.Update.AutoCheckUpdate\":{\"subConf\":{\"checkBeta\":false},\"value\":false}}' }"
-    ],
-    "pre_install": [
-        "Stop-Process -Name PixPin -Force -ErrorAction SilentlyContinue"
-    ],
+    "post_install": "if (!(Test-Path \"$dir\\Config\\config.json\")) { Set-Content -Encoding ASCII -Path \"$dir\\Config\\config.json\" -Value '{\"System.Update.AutoCheckUpdate\":{\"subConf\":{\"checkBeta\":false},\"value\":false}}' }",
+    "pre_install": "Stop-Process -Name PixPin -Force -ErrorAction SilentlyContinue",
     "shortcuts": [
         [
             "PixPin.exe",
@@ -39,9 +35,7 @@
         ]
     ],
     "uninstaller": {
-        "script": [
-            "Stop-Process -Name PixPin -Force -ErrorAction SilentlyContinue"
-        ]
+        "script": "Stop-Process -Name PixPin -Force -ErrorAction SilentlyContinue"
     },
-    "version": "3.6.6.0"
+    "version": "3.7.4.8"
 }

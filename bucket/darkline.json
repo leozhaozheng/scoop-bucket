@@ -1,12 +1,12 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "c0d1ae80ae3cef0f3243a6d398ca8c6a07a2121c855920bcf171b86617c394a9",
-            "url": "https://github.com/anomalyco/darkline/releases/download/v1.5.1/darkline-1.5.1-windows-x64-portable.exe#/darkline.exe"
+            "hash": "4b23d9d81935a44085631cf04f942bac64ed2d611a302cfdc02b0e96a6edfdc7",
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.5.4/darkline-1.5.4-windows-x64-portable.exe#/darkline.exe"
         },
         "arm64": {
-            "hash": "07d20dea1faead8c44c6a74980107e8cc18d865616bb8b8e6a1a4926a1d42d8f",
-            "url": "https://github.com/anomalyco/darkline/releases/download/v1.5.1/darkline-1.5.1-windows-arm64-portable.exe#/darkline.exe"
+            "hash": "5530a979b90e519f2fbcb5fffa95776963ce9e552bf74b48cb30176e19b63f63",
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.5.4/darkline-1.5.4-windows-arm64-portable.exe#/darkline.exe"
         }
     },
     "autoupdate": {
@@ -40,5 +40,5 @@
     "uninstaller": {
         "script": "Get-Process -Name 'darkline' -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue"
     },
-    "version": "1.5.1"
+    "version": "1.5.4"
 }

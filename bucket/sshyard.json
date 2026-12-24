@@ -1,12 +1,12 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "83bcb675defc04adbfda77f6c5ddc2ff896ae93772371f9d8c1679d759fdcfe0",
-            "url": "https://github.com/Licoy/sshyard/releases/download/v1.15.1/sshyard-1.15.1-windows-amd64-portable.zip"
+            "hash": "496ccdc262d128b848a8146f0780a49a96cafa894355796284f3cada8a42af9c",
+            "url": "https://github.com/Licoy/sshyard/releases/download/v1.16.0/sshyard-1.16.0-windows-amd64-portable.zip"
         },
         "arm64": {
-            "hash": "15d5fcac053f9a9b16c7428ef1553bae18ff14c874bd799a70e3703e90254c6e",
-            "url": "https://github.com/Licoy/sshyard/releases/download/v1.15.1/sshyard-1.15.1-windows-arm64-portable.zip"
+            "hash": "3623a0f84cc5ef09609fde0b24353f81370b08904e81874c554960228242ea49",
+            "url": "https://github.com/Licoy/sshyard/releases/download/v1.16.0/sshyard-1.16.0-windows-arm64-portable.zip"
         }
     },
     "autoupdate": {
@@ -38,5 +38,5 @@
     "uninstaller": {
         "script": "Stop-Process -Name SSHYard -Force -ErrorAction SilentlyContinue"
     },
-    "version": "1.15.1"
+    "version": "1.16.0"
 }

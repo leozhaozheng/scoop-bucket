@@ -35,6 +35,7 @@ scoop install leo/winshun
 - [make-look-scanned](bucket/make-look-scanned.json) —— 让 PDF 看起来像扫描件（CLI，或在浏览器里通过 WASM 运行）。
 - [opencode-desktop2](bucket/opencode-desktop2.json) —— OpenCode v2 桌面版，开源 AI 编程 agent。
 - [opentaskbar](bucket/opentaskbar.json) —— macOS 风格的悬浮 Dock 与任务栏替代，适用于 Windows 10 / 11。
+- [optimizerduck](bucket/optimizerduck.json) —— 免费开源的 Windows 优化工具，专注性能、隐私与简洁（需管理员权限）。
 - [pixpin](bucket/pixpin.json) —— 功能强大、使用简单的截图 / 贴图工具。
 - [sshyard](bucket/sshyard.json) —— 桌面 SSH / SFTP 客户端，将终端、文件管理与 AI 助手集成于一体。
 - [textus](bucket/textus.json) —— 下一代 Markdown 编辑器，内置 AI 写作助手。
@@ -77,6 +78,7 @@ scoop install leo/winshun
 - [make-look-scanned](bucket/make-look-scanned.json) — Makes PDFs look scanned (CLI, or in the browser via WASM).
 - [opencode-desktop2](bucket/opencode-desktop2.json) — OpenCode v2 desktop app, the open source AI coding agent.
 - [opentaskbar](bucket/opentaskbar.json) — Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11.
+- [optimizerduck](bucket/optimizerduck.json) — Free, open-source Windows optimization tool focused on performance, privacy, and simplicity (requires administrator rights).
 - [pixpin](bucket/pixpin.json) — Powerful yet simple screenshot and pin-to-screen tool.
 - [sshyard](bucket/sshyard.json) — Native desktop SSH / SFTP client that brings terminals, file management and AI assistance into one app.
 - [textus](bucket/textus.json) — The next-generation Markdown editor, with an AI writing assistant.

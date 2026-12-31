@@ -1,8 +1,8 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "c3b8bc5b8574f519d7ee547e19ec051989537faba261e31f388c64d405663fce",
-            "url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.50/Ekko.Studio-0.8.50-x64.exe#/dl.7z"
+            "hash": "63b557517a29b2d1c6a6fa7939b0c279816d983af4adcaad5b8c86c6148f4cf2",
+            "url": "https://github.com/EKKOLearnAI/ekko-studio/releases/download/v0.8.51/Ekko.Studio-0.8.51-x64.exe#/dl.7z"
         }
     },
     "autoupdate": {
@@ -32,5 +32,5 @@
             "Ekko Studio"
         ]
     ],
-    "version": "0.8.50"
+    "version": "0.8.51"
 }

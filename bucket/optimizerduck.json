@@ -1,12 +1,12 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "5051fcd9d0c96f9712726692ed3f2aead8f5366393cdf6e41164a537a5b08fc4",
-            "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.30.0/optimizerDuck-Windows-x64-2.30.0.exe#/optimizerDuck.exe"
+            "hash": "bf0d7b8ce2293af387409b66f3791ef020a9acfef024a2b73c84c0cd7928cd8e",
+            "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.36.7/optimizerDuck-Windows-x64-2.36.7.exe#/optimizerDuck.exe"
         },
         "arm64": {
-            "hash": "de43e2bd2cbd7c079a0b55df36b064ca2f9a75549985eec8237d17abc8e09c9f",
-            "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.30.0/optimizerDuck-Windows-arm64-2.30.0.exe#/optimizerDuck.exe"
+            "hash": "9bb4d6362d66ec5658906ef5010fb0c85350276c50492259160df151a27d9505",
+            "url": "https://github.com/itsfatduck/optimizerDuck/releases/download/v2.36.7/optimizerDuck-Windows-arm64-2.36.7.exe#/optimizerDuck.exe"
         }
     },
     "autoupdate": {
@@ -27,9 +27,7 @@
     "homepage": "https://optimizerduck.app/",
     "license": "GPL-3.0",
     "notes": "Portable single exe, no installation required. Requires administrator rights; create a system restore point before applying optimizations. Revert backups are stored in %LocalAppData%\\optimizerDuck\\Revert\\.",
-    "pre_install": [
-        "Stop-Process -Name optimizerDuck -Force -ErrorAction SilentlyContinue"
-    ],
+    "pre_install": "Stop-Process -Name optimizerDuck -Force -ErrorAction SilentlyContinue",
     "shortcuts": [
         [
             "optimizerDuck.exe",
@@ -37,9 +35,7 @@
         ]
     ],
     "uninstaller": {
-        "script": [
-            "Stop-Process -Name optimizerDuck -Force -ErrorAction SilentlyContinue"
-        ]
+        "script": "Stop-Process -Name optimizerDuck -Force -ErrorAction SilentlyContinue"
     },
-    "version": "2.30.0"
+    "version": "2.36.7"
 }

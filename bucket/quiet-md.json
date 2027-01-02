@@ -1,8 +1,8 @@
 {
     "architecture": {
         "64bit": {
-            "hash": "5ae88ac68906d0368c1d75c0f763eb58e2b58f66132a21fd9d93f8850de289e6",
-            "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.20/quiet-md-0.2.20-windows-x64-portable.zip"
+            "hash": "e1de80be6d18b0a8104f991e769c451c597d86c1bab0b3a55bd082a32e58e029",
+            "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.21/quiet-md-0.2.21-windows-x64-portable.zip"
         }
     },
     "autoupdate": {
@@ -25,9 +25,7 @@
     "license": "MIT",
     "notes": "Beta, fast-moving. Portable build: data lives in the persisted data folder next to the exe. quiet.exe is the CLI, quiet_md.exe is the GUI.",
     "persist": "data",
-    "pre_install": [
-        "Stop-Process -Name quiet_md -Force -ErrorAction SilentlyContinue"
-    ],
+    "pre_install": "Stop-Process -Name quiet_md -Force -ErrorAction SilentlyContinue",
     "shortcuts": [
         [
             "quiet_md.exe",
@@ -35,9 +33,7 @@
         ]
     ],
     "uninstaller": {
-        "script": [
-            "Stop-Process -Name quiet_md -Force -ErrorAction SilentlyContinue"
-        ]
+        "script": "Stop-Process -Name quiet_md -Force -ErrorAction SilentlyContinue"
     },
-    "version": "0.2.20"
+    "version": "0.2.21"
 }

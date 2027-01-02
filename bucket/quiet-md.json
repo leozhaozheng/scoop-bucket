@@ -1,0 +1,43 @@
+{
+    "architecture": {
+        "64bit": {
+            "hash": "5ae88ac68906d0368c1d75c0f763eb58e2b58f66132a21fd9d93f8850de289e6",
+            "url": "https://github.com/s1dashu/quiet-md/releases/download/v0.2.20/quiet-md-0.2.20-windows-x64-portable.zip"
+        }
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/s1dashu/quiet-md/releases/download/v$version/quiet-md-$version-windows-x64-portable.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.sha256"
+        }
+    },
+    "bin": "quiet.exe",
+    "checkver": {
+        "regex": "/releases/tag/v([\\d.]+)\"",
+        "url": "https://github.com/s1dashu/quiet-md/releases"
+    },
+    "description": "Quiet — beautiful, lightweight, high-performance local notes, built in Rust (native GPUI, no WebView). Your notes are plain files you own.",
+    "homepage": "https://quiet.md",
+    "license": "MIT",
+    "notes": "Beta, fast-moving. Portable build: data lives in the persisted data folder next to the exe. quiet.exe is the CLI, quiet_md.exe is the GUI.",
+    "persist": "data",
+    "pre_install": [
+        "Stop-Process -Name quiet_md -Force -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "quiet_md.exe",
+            "Quiet"
+        ]
+    ],
+    "uninstaller": {
+        "script": [
+            "Stop-Process -Name quiet_md -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "version": "0.2.20"
+}

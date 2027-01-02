@@ -32,12 +32,15 @@ scoop install leo/winshun
 - [deepseek-harness](bucket/deepseek-harness.json) —— DeepSeek 开源 agent harness 的桌面版。
 - [ekko-studio](bucket/ekko-studio.json) —— Ekko Studio 桌面应用。
 - [fastsh](bucket/fastsh.json) —— 原生 Windows 命令执行器、网页内容提炼工具与 MCP 服务器，单个 Rust exe。
+- [frame-player](bucket/frame-player.json) —— 基于 libmpv 的视频播放器：本地文件、链接、磁力流媒体、投屏与同步观影（beta，便携版）。
 - [make-look-scanned](bucket/make-look-scanned.json) —— 让 PDF 看起来像扫描件（CLI，或在浏览器里通过 WASM 运行）。
 - [opencode-desktop2](bucket/opencode-desktop2.json) —— OpenCode v2 桌面版，开源 AI 编程 agent。
 - [opentaskbar](bucket/opentaskbar.json) —— macOS 风格的悬浮 Dock 与任务栏替代，适用于 Windows 10 / 11。
 - [optimizerduck](bucket/optimizerduck.json) —— 免费开源的 Windows 优化工具，专注性能、隐私与简洁（需管理员权限）。
 - [pixpin](bucket/pixpin.json) —— 功能强大、使用简单的截图 / 贴图工具。
+- [quiet-md](bucket/quiet-md.json) —— Quiet：Rust + GPUI 原生本地笔记，无 WebView，笔记就是你自己的纯文件（beta，便携版）。
 - [sshyard](bucket/sshyard.json) —— 桌面 SSH / SFTP 客户端，将终端、文件管理与 AI 助手集成于一体。
+- [swiftpad](bucket/swiftpad.json) —— Rust 写的快速 Notepad++ 替代品，兼容许多 Notepad++ 插件，能处理超大文件（离线版，无自带更新器）。
 - [textus](bucket/textus.json) —— 下一代 Markdown 编辑器，内置 AI 写作助手。
 - [wabi](bucket/wabi.json) —— Wabi 桌面客户端，帮你整理生活的 AI。
 - [winshun](bucket/winshun.json) —— 免费开源的 Windows 搜索启动器：拼音文件搜索、全文搜索、剪贴板历史与 MCP 服务。
@@ -75,12 +78,15 @@ scoop install leo/winshun
 - [deepseek-harness](bucket/deepseek-harness.json) — The open-source agent harness from DeepSeek, as a desktop app.
 - [ekko-studio](bucket/ekko-studio.json) — Ekko Studio desktop application.
 - [fastsh](bucket/fastsh.json) — Fast native Windows command runner, smart web distiller, and MCP server in a standalone Rust exe.
+- [frame-player](bucket/frame-player.json) — Video player built on libmpv: local files, links, torrent streaming, casting and watching together in sync (beta, portable build).
 - [make-look-scanned](bucket/make-look-scanned.json) — Makes PDFs look scanned (CLI, or in the browser via WASM).
 - [opencode-desktop2](bucket/opencode-desktop2.json) — OpenCode v2 desktop app, the open source AI coding agent.
 - [opentaskbar](bucket/opentaskbar.json) — Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11.
 - [optimizerduck](bucket/optimizerduck.json) — Free, open-source Windows optimization tool focused on performance, privacy, and simplicity (requires administrator rights).
 - [pixpin](bucket/pixpin.json) — Powerful yet simple screenshot and pin-to-screen tool.
+- [quiet-md](bucket/quiet-md.json) — Quiet: native Rust + GPUI local notes with no WebView; your notes are plain files you own (beta, portable build).
 - [sshyard](bucket/sshyard.json) — Native desktop SSH / SFTP client that brings terminals, file management and AI assistance into one app.
+- [swiftpad](bucket/swiftpad.json) — Fast Notepad++ alternative made in Rust; runs many Notepad++ plugins and handles very large files (offline build, no built-in updater).
 - [textus](bucket/textus.json) — The next-generation Markdown editor, with an AI writing assistant.
 - [wabi](bucket/wabi.json) — Wabi desktop client, the AI that organizes your life.
 - [winshun](bucket/winshun.json) — Free and open-source Windows search launcher: pinyin file search, full-text search, clipboard history, and MCP server.

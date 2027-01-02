@@ -1,0 +1,40 @@
+{
+    "architecture": {
+        "64bit": {
+            "hash": "c3476a91605bec5adfb9ee6a76f20829316a7f8651184847bc40cf4a2f1250f3",
+            "url": "https://github.com/888slln/SwiftPad/releases/download/v0.12.0/SwiftPad-Offline-x64.zip"
+        }
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/888slln/SwiftPad/releases/download/v$version/SwiftPad-Offline-x64.zip"
+            }
+        }
+    },
+    "bin": "SwiftPad.exe",
+    "checkver": {
+        "regex": "/releases/tag/v([\\d.]+)\"",
+        "url": "https://github.com/888slln/SwiftPad/releases"
+    },
+    "description": "Fast Notepad++ alternative for Windows, made in Rust. Runs many Notepad++ plugins, opens in about 30 ms and handles very large files.",
+    "extract_dir": "SwiftPad",
+    "homepage": "https://github.com/888slln/SwiftPad",
+    "license": "MIT",
+    "notes": "Offline build without the built-in updater; Scoop manages updates. Settings and remembered tabs live in %LOCALAPPDATA%\\SwiftPad. Not code-signed.",
+    "pre_install": [
+        "Stop-Process -Name SwiftPad -Force -ErrorAction SilentlyContinue"
+    ],
+    "shortcuts": [
+        [
+            "SwiftPad.exe",
+            "SwiftPad"
+        ]
+    ],
+    "uninstaller": {
+        "script": [
+            "Stop-Process -Name SwiftPad -Force -ErrorAction SilentlyContinue"
+        ]
+    },
+    "version": "0.12.0"
+}
